@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NotasApre | Mi espacio académico</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <div class="aplicacion">
+
+        <!-- MENU LATERAL -->
+        <aside class="menu-lateral">
+
+            <div class="logo">
+                <div class="logo-icono">N</div>
+                <div>
+                    <h2>NotasApre</h2>
+                    <span>Tu espacio de aprendizaje</span>
+                </div>
+            </div>
+
+            <p class="menu-etiqueta">MENÚ PRINCIPAL</p>
+
+            <nav>
+
+                <a href="#" id="enlaceInicio" class="activo">
+                    <span class="nav-icono">⌂</span>
+                    <span>Inicio</span>
+                </a>
+
+                <a href="#" id="enlaceTemas">
+                    <span class="nav-icono">▤</span>
+                    <span>Mis temas</span>
+                </a>
+
+                <a href="#" id="enlaceBiblioteca">
+                    <span class="nav-icono">▣</span>
+                    <span>Biblioteca</span>
+                </a>
+
+                <a href="#" id="enlacePerfil">
+                    <span class="nav-icono">♙</span>
+                    <span>Mi perfil</span>
+                </a>
+
+            </nav>
+
+            <div class="menu-inferior">
+                <div class="menu-inferior-icono">✦</div>
+                <div>
+                    <strong>Aprende a tu ritmo</strong>
+                    <p>Tu conocimiento siempre contigo.</p>
+                </div>
+            </div>
+
+        </aside>
+
+        <!-- CONTENIDO PRINCIPAL -->
+        <main class="contenido">
+
+            <!-- PANEL DE INICIO -->
+            <section id="panelInicio">
+
+                <header class="encabezado">
+                    <div>
+                        <span class="encabezado-etiqueta">PANEL PRINCIPAL</span>
+                        <h2>Mi espacio académico</h2>
+                    </div>
+                    <span class="estado-aprendizaje">
+                        <span class="punto-activo"></span>
+                        Mi aprendizaje
+                    </span>
+                </header>
+
+                <section class="bienvenida">
+
+                    <div class="bienvenida-contenido">
+
+                        <span class="bienvenida-etiqueta">
+                            ✦ TU ESPACIO DE APRENDIZAJE
+                        </span>
+
+                        <h1>¡Bienvenido a <span>NotasApre!</span></h1>
+
+                        <p>
+                            Cada apunte cuenta. Organiza tus conocimientos,
+                            estudia nuevos temas y construye tu propio camino
+                            de aprendizaje.
+                        </p>
+
+                        <button id="crearTema" class="boton-principal">
+                            <span>＋</span> Crear nuevo tema
+                        </button>
+
+                    </div>
+
+                    <div class="bienvenida-decoracion">
+                        <div class="decoracion-circulo circulo-uno"></div>
+                        <div class="decoracion-circulo circulo-dos"></div>
+                        <div class="decoracion-libro">📚</div>
+                        <span class="decoracion-estrella estrella-uno">✦</span>
+                        <span class="decoracion-estrella estrella-dos">✧</span>
+                    </div>
+
+                </section>
+
+                <section class="resumen-inicio">
+
+                    <div class="titulo-seccion">
+                        <div>
+                            <span class="subtitulo-seccion">TU PROGRESO</span>
+                            <h2>Tu actividad académica</h2>
+                        </div>
+                    </div>
+
+                    <div class="estadisticas">
+
+                        <div class="tarjeta-estadistica">
+                            <div class="estadistica-icono icono-azul">📚</div>
+                            <div>
+                                <p>Total de temas</p>
+                                <h2 id="totalTemas">0</h2>
+                                <span>Temas creados</span>
+                            </div>
+                        </div>
+
+                        <div class="tarjeta-estadistica">
+                            <div class="estadistica-icono icono-verde">📝</div>
+                            <div>
+                                <p>Apuntes guardados</p>
+                                <h2 id="totalApuntes">0</h2>
+                                <span>Conocimientos registrados</span>
+                            </div>
+                        </div>
+
+                        <div class="tarjeta-estadistica">
+                            <div class="estadistica-icono icono-morado">⭐</div>
+                            <div>
+                                <p>Temas estudiados</p>
+                                <h2 id="temasEstudiados">0</h2>
+                                <span>Temas con apuntes</span>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </section>
+
+                <section class="actividad-reciente">
+
+                    <div class="titulo-seccion">
+                        <div>
+                            <span class="subtitulo-seccion">SIGUE APRENDIENDO</span>
+                            <h2>Continuar aprendiendo</h2>
+                        </div>
+
+                        <button id="verTodosTemas" class="boton-secundario">
+                            Ver todos mis temas →
+                        </button>
+                    </div>
+
+                    <div id="actividadReciente" class="contenedor-actividad"></div>
+
+                </section>
+
+            </section>
+
+            <!-- PANEL DE MIS TEMAS -->
+            <section id="panelTemas" hidden>
+
+                <header class="encabezado">
+                    <div>
+                        <span class="encabezado-etiqueta">ORGANIZA TU APRENDIZAJE</span>
+                        <h2>Mis temas de estudio</h2>
+                    </div>
+                    <span class="estado-aprendizaje">Mi aprendizaje</span>
+                </header>
+
+                <section class="seccion-mis-temas">
+
+                    <div class="titulo-seccion">
+
+                        <div>
+                            <span class="subtitulo-seccion">TU CONTENIDO</span>
+                            <h1>Todos mis temas</h1>
+                            <p>Abre un tema para continuar estudiando.</p>
+                        </div>
+
+                        <button id="crearTemaDesdeTemas">
+                            + Crear nuevo tema
+                        </button>
+
+                    </div>
+
+                    <input
+                        type="text"
+                        id="buscador"
+                        placeholder="⌕  Buscar un tema..."
+                    >
+
+                    <div id="misTemas" class="contenedor-temas"></div>
+
+                </section>
+
+            </section>
+
+            <!-- PANEL DE BIBLIOTECA -->
+            <section id="panelBiblioteca" hidden>
+
+                <header class="encabezado">
+                    <div>
+                        <span class="encabezado-etiqueta">TU CONOCIMIENTO</span>
+                        <h2>Mi Biblioteca</h2>
+                    </div>
+                    <span class="estado-aprendizaje">Mis apuntes</span>
+                </header>
+
+                <div class="encabezado-biblioteca">
+                    <span class="subtitulo-seccion">TODO EN UN SOLO LUGAR</span>
+                    <h1>Mis apuntes guardados</h1>
+                    <p>
+                        Aquí encontrarás los apuntes de todos tus temas,
+                        organizados por separado.
+                    </p>
+                </div>
+
+                <div id="listaBiblioteca" class="lista-biblioteca"></div>
+
+            </section>
+
+            <!-- PANEL DE CHAT -->
+            <section id="panelChat" hidden>
+
+                <header class="encabezado">
+
+                    <button id="volverInicio" class="boton-volver">
+                        ← Volver
+                    </button>
+
+                    <span class="estado-aprendizaje">Espacio académico</span>
+
+                </header>
+
+                <div class="chat-titulo">
+
+                    <h2 id="nombreChat">Nombre del tema</h2>
+
+                    <button id="botonRecordar" class="boton-recordar">
+                        ✨ Recordar tema
+                    </button>
+
+                </div>
+
+                <div id="mensajes" class="mensajes"></div>
+
+                <form id="formularioChat">
+
+                    <textarea
+                        id="entradaMensaje"
+                        placeholder="Escribe tus apuntes o conocimientos..."
+                        rows="3"
+                        maxlength="5000"
+                        required
+                    ></textarea>
+
+                    <div class="chat-acciones">
+
+                        <span>Tu información se guarda automáticamente.</span>
+
+                        <button type="submit">
+                            Enviar mensaje
+                        </button>
+
+                    </div>
+
+                </form>
+
+            </section>
+
+            <!-- PANEL DE MI PERFIL -->
+            <section id="panelPerfil" hidden>
+
+                <header class="encabezado">
+                    <div>
+                        <span class="encabezado-etiqueta">TU ESPACIO PERSONAL</span>
+                        <h2>Mi perfil</h2>
+                    </div>
+
+                    <span class="estado-aprendizaje">
+                        Mi información
+                    </span>
+                </header>
+
+                <div class="perfil-contenedor">
+
+                    <div class="perfil-presentacion">
+
+                        <div class="perfil-avatar">
+                            <img
+                                id="imagenPerfil"
+                                src=""
+                                alt="Foto de perfil"
+                                hidden
+                            >
+                            <span id="inicialPerfil">N</span>
+                        </div>
+
+                        <div>
+                            <span class="subtitulo-seccion">MI PRESENTACIÓN</span>
+                            <h1 id="nombreVisiblePerfil">Mi nombre</h1>
+                            <p id="usuarioVisiblePerfil">@usuario</p>
+                            <p id="biografiaVisiblePerfil">
+                                Cuéntales a los demás quién eres.
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <div class="perfil-columnas">
+
+                        <!-- EDITAR INFORMACIÓN -->
+                        <div class="perfil-tarjeta">
+
+                            <h2>Información personal</h2>
+
+                            <p class="perfil-descripcion">
+                                Personaliza tu espacio académico.
+                            </p>
+
+                            <form id="formularioPerfil">
+
+                                <label for="nombrePerfil">Nombre</label>
+                                <input
+                                    type="text"
+                                    id="nombrePerfil"
+                                    placeholder="Escribe tu nombre"
+                                    maxlength="60"
+                                >
+
+                                <label for="usuarioPerfil">Nombre de usuario</label>
+                                <input
+                                    type="text"
+                                    id="usuarioPerfil"
+                                    placeholder="Ejemplo: estudiante01"
+                                    maxlength="30"
+                                >
+
+                                <label for="biografiaPerfil">Biografía</label>
+                                <textarea
+                                    id="biografiaPerfil"
+                                    rows="4"
+                                    maxlength="300"
+                                    placeholder="Cuéntanos un poco sobre ti..."
+                                ></textarea>
+
+                                <label for="interesesPerfil">
+                                    Mis intereses
+                                </label>
+                                <input
+                                    type="text"
+                                    id="interesesPerfil"
+                                    placeholder="Ejemplo: programación, musica o hobbies"
+                                >
+
+                                <small>
+                                    Separa cada interés con una coma.
+                                </small>
+
+                                <label for="conocimientosPerfil">
+                                    Mis conocimientos
+                                </label>
+                                <input
+                                    type="text"
+                                    id="conocimientosPerfil"
+                                    placeholder="Ejemplo: Ingles, Diseño, HTML"
+                                >
+
+                                <small>
+                                    Separa cada conocimiento con una coma.
+                                </small>
+
+                                <label for="fotoPerfil">Foto de perfil</label>
+                                <input
+                                    type="file"
+                                    id="fotoPerfil"
+                                    accept="image/*"
+                                >
+
+                                <button type="submit" class="boton-guardar-perfil">
+                                    Guardar cambios
+                                </button>
+
+                                <p id="estadoGuardadoPerfil"></p>
+
+                            </form>
+
+                        </div>
+
+                        <!-- INFORMACIÓN VISIBLE -->
+                        <div class="perfil-tarjeta">
+
+                            <h2>Sobre mí</h2>
+
+                            <p class="perfil-descripcion">
+                                Estos son los intereses y conocimientos
+                                que forman parte de tu perfil.
+                            </p>
+
+                            <div class="perfil-grupo">
+
+                                <h3>Mis intereses</h3>
+
+                                <div
+                                    id="interesesVisiblesPerfil"
+                                    class="perfil-etiquetas"
+                                >
+                                    <span>Aún no has agregado intereses.</span>
+                                </div>
+
+                            </div>
+
+                            <div class="perfil-grupo">
+
+                                <h3>Mis conocimientos</h3>
+
+                                <div
+                                    id="conocimientosVisiblesPerfil"
+                                    class="perfil-etiquetas"
+                                >
+                                    <span>Aún no has agregado conocimientos.</span>
+                                </div>
+
+                            </div>
+
+                            <div class="perfil-aviso">
+
+                                <span>✦</span>
+
+                                <div>
+                                    <strong>Tu espacio académico</strong>
+                                    <p>
+                                        Más adelante, NotasApre podrá ayudarte
+                                        a conectar con estudiantes que compartan
+                                        tus intereses y conocimientos.
+                                    </p>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
